@@ -37,4 +37,5 @@ The Gateway consolidates distributed microservice protocols into clean, versione
 ```bash
 docker-compose up --build
 ```
+Or locally: go run main.go (requires .env setup).
 
