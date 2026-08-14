@@ -1,6 +1,6 @@
 # Explore API Gateway (Service Orchestrator)
 
-A high-performance API Gateway and Edge BFF (Backend-for-Frontend) service built in Go using the Gin web framework and gRPC protocols. This service acts as the orchestration layer that coordinates the primary Matchmaking Engine (`exploreService`) and the High-Velocity Cache Layer (`cacheService`) to handle high-concurrency traffic across massive user bases (designed for 15M+ users).
+A high-performance API Gateway service built in Go using the Gin web framework and gRPC protocols. This service acts as the orchestration layer that coordinates the primary Matchmaking Engine (`exploreService`) and the High-Velocity Cache Layer (`cacheService`) to handle high-concurrency traffic across massive user bases (designed for 15M+ users).
 
 ## Core Architectural & Scalability Decisions
 
